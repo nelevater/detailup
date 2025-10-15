@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fahrzeugaufbereitung – Innen- & Außenreinigung | DetailUp</title>
+  <meta name="description" content="Professionelle Fahrzeugaufbereitung: Innen- & Außenreinigung mit hochwertigen Maschinen und Reinigern. Mobil oder vor Ort. Schnelle Termine, fairer Preis." />
+  <meta property="og:title" content="Fahrzeugaufbereitung – Innen- & Außenreinigung" />
+  <meta property="og:description" content="Hochwertige Autoaufbereitung mit Maschinenpolitur, Innenreinigung, Geruchsneutralisation u.v.m." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    :root{--bg:#0b1020;--card:#0f172a;--muted:#94a3b8;--acc:#0ea5e9;--ok:#10b981;--warn:#f59e0b;--err:#ef4444;}
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;color:#e5e7eb;background:var(--bg);}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    .btn{display:inline-block;padding:14px 18px;border-radius:14px;background:var(--acc);color:#001018;font-weight:700;transition:.2s;box-shadow:0 6px 20px rgba(14,165,233,.25)}
+    .btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(14,165,233,.35)}
+    .btn.outline{background:transparent;border:2px solid var(--acc);color:#caf0ff}
+    header{position:sticky;top:0;background:rgba(11,16,32,.7);backdrop-filter:saturate(160%) blur(8px);z-index:10;border-bottom:1px solid rgba(255,255,255,.06)}
+    nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+    nav .logo{display:flex;gap:10px;align-items:center;font-weight:800}
+    nav .logo .dot{width:12px;height:12px;border-radius:999px;background:var(--acc);box-shadow:0 0 0 4px rgba(14,165,233,.2)}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    nav a{padding:8px 10px;border-radius:10px;color:#dbeafe}
+    nav a:hover{background:rgba(255,255,255,.06)}
+    .hero{padding:96px 0 64px;background:radial-gradient(1200px 500px at 70% -20%, rgba(14,165,233,.25), transparent 60%),radial-gradient(900px 400px at 0% 0%, rgba(34,197,94,.18), transparent 60%)}
+    .hero h1{font-size:46px;line-height:1.1;margin:0 0 14px}
+    .hero p{color:var(--muted);max-width:700px;font-size:18px}
+    .hero .cta{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+    .badges{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+    .badge{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03);padding:8px 12px;border-radius:12px;color:#cbd5e1;font-size:14px}
+    section{padding:56px 0;border-top:1px solid rgba(255,255,255,.06)}
+    h2{font-size:32px;margin:0 0 22px}
+    .grid{display:grid;gap:18px}
+    .cards-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+    .card{background:var(--card);padding:20px;border-radius:18px;border:1px solid rgba(255,255,255,.06)}
+    .card h3{margin:0 0 8px}
+    .price{font-size:32px;font-weight:800}
+    .muted{color:var(--muted)}
+    .list{display:grid;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+    .list li{display:flex;gap:8px;align-items:flex-start}
+    .tick{color:var(--ok);font-weight:900}
+    .x{color:var(--err);font-weight:900}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+    .gallery img{width:100%;height:150px;object-fit:cover;border-radius:14px;border:1px solid rgba(255,255,255,.07)}
+    .faq details{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:14px}
+    .faq details+details{margin-top:10px}
+    .split{display:grid;grid-template-columns:1.1fr .9fr;gap:30px}
+    @media (max-width:900px){.split{grid-template-columns:1fr}}
+    .contact-card form{display:grid;gap:10px}
+    input,textarea,select{width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0b1224;color:#e5e7eb}
+    footer{padding:30px 0;color:#94a3b8}
+    .foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;background:#0b1224;border:1px solid rgba(255,255,255,.06);padding:10px 14px}
+    .kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    @media (max-width:700px){.kpi{grid-template-columns:1fr;}}
+    .kpi .card{text-align:center}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CarWash",
+    "name": "DetailUp",
+    "image": "/og-image.jpg",
+    "url": "https://www.DetailUp.de/",
+    "telephone": "+49 176 24809279",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Barsbüttel",
+      "addressLocality": "[Hamburg",
+      "postalCode": "22885",
+      "addressCountry": "DE"
+    },
+    "areaServed": "Hamburg und Umgebung",
+    "priceRange": "€€",
+    "openingHours": "Mo-Fr 09:00-18:00",
+    "servesCuisine": "",
+    "description": "Professionelle Innen- und Außenreinigung, Maschinenpolitur, Keramikversiegelung, Geruchsneutralisation. Mobil oder in der Werkstatt.",
+    "sameAs": ["https://www.instagram.com/Detail.Up"]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo"><span class="dot"></span> <span>DetailUp</span></div>
+        <ul>
+          <li><a href="#leistungen">Leistungen</a></li>
+          <li><a href="#preise">Preise</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#kontakt" class="btn">Jetzt Termin</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container split">
+        <div>
+          <h1>Fahrzeugaufbereitung auf Profi‑Niveau – innen & außen</h1>
+          <p>Ich reinige Fahrzeuge gründlich und materialschonend mit <strong>hochwertigen Maschinen</strong> und <strong>professionellen Reinigern</strong> – von der Tiefenreinigung des Innenraums bis zur glänzenden Außenaufbereitung inkl. Lackpflege.</p>
+          <div class="badges">
+            <span class="badge">Mobil & vor Ort</span>
+            <span class="badge">Schonende Handwäsche</span>
+            <span class="badge">Maschinenpolitur</span>
+            <span class="badge">Termin innerhalb 14 Tagen*</span>
+          </div>
+          <div class="cta">
+            <a class="btn" href="#kontakt">Termin anfragen</a>
+            <a class="btn outline" href="https://wa.me/4900000000000" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+          <p class="muted" style="margin-top:10px">*je nach Auslastung</p>
+        </div>
+        <div>
+          <div class="kpi">
+            <div class="card"><div class="price">2000+</div><div class="muted">gereinigte Stunden</div></div>
+            <div class="card"><div class="price">5.0★</div><div class="muted">zufriedene Kunden</div></div>
+            <div class="card"><div class="price">100%</div><div class="muted">Zufriedenheitsgarantie</div></div>
+          </div>
+          <p class="muted" style="font-size:12px;margin-top:8px"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="leistungen">
+      <div class="container">
+        <h2>Leistungen</h2>
+        <div class="grid cards-3">
+          <div class="card">
+            <h3>Innenreinigung Premium</h3>
+            <ul class="list">
+              <li><span class="tick">✓</span>Saugen aller Flächen, Kofferraum</li>
+              <li><span class="tick">✓</span>Nassreinigung & Shampoonierung Polster/Teppiche</li>
+              <li><span class="tick">✓</span>Lederreinigung & Pflege</li>
+              <li><span class="tick">✓</span>Kunststoffpflege & Cockpit</li>
+              <li><span class="tick">✓</span>Fenster innen/außen</li>
+              <li><span class="tick">✓</span>Geruchsneutralisation (Ozon auf Wunsch)</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Außenaufbereitung Glanz</h3>
+            <ul class="list">
+              <li><span class="tick">✓</span>Schonende Vorwäsche & Handwäsche</li>
+              <li><span class="tick">✓</span>Felgen-/Reifenreinigung, Flugrostentfernung</li>
+              <li><span class="tick">✓</span>Maschinenpolitur (1‑stufig)</li>
+              <li><span class="tick">✓</span>Versiegelung (Wachs/SiO₂)</li>
+              <li><span class="tick">✓</span>Detailing von Emblemen & Einstiegen</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Komplettpaket Showroom</h3>
+            <ul class="list">
+              <li><span class="tick">✓</span>Innen & Außen vollständig</li>
+              <li><span class="tick">✓</span>Mehrstufige Politur (auf Wunsch)</li>
+              <li><span class="tick">✓</span>Keramikversiegelung (Upgrade)</li>
+              <li><span class="tick">✓</span>Motorraumreinigung (sanft)</li>
+              <li><span class="tick">✓</span>Abholung & Rückgabe (optional)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="preise">
+      <div class="container">
+        <h2>Transparente Preise</h2>
+        <p class="muted">Endpreise variieren je nach Fahrzeuggröße und Zustand. Enthält gesetzliche MwSt.</p>
+        <div class="grid cards-3">
+          <div class="card">
+            <h3>Innen Premium</h3>
+            <div class="price">ab 119€</div>
+            <ul class="list">
+              <li><span class="tick">✓</span>Kleinwagen: 119–139€</li>
+              <li><span class="tick">✓</span>Kompakt/Mittel: 139–169€</li>
+              <li><span class="tick">✓</span>SUV/Van: 169–199€</li>
+            </ul>
+            <div style="margin-top:14px"><a class="btn" href="#kontakt">Termin sichern</a></div>
+          </div>
+          <div class="card">
+            <h3>Außen Glanz</h3>
+            <div class="price">ab 99€</div>
+            <ul class="list">
+              <li><span class="tick">✓</span>Kleinwagen: 99–129€</li>
+              <li><span class="tick">✓</span>Kompakt/Mittel: 129–159€</li>
+              <li><span class="tick">✓</span>SUV/Van: 159–199€</li>
+            </ul>
+            <div style="margin-top:14px"><a class="btn" href="#kontakt">Anfragen</a></div>
+          </div>
+          <div class="card">
+            <h3>Komplettpaket</h3>
+            <div class="price">ab 199€</div>
+            <ul class="list">
+              <li><span class="tick">✓</span>Kleinwagen: 199–249€</li>
+              <li><span class="tick">✓</span>Kompakt/Mittel: 229–299€</li>
+              <li><span class="tick">✓</span>SUV/Van: 279–349€</li>
+            </ul>
+            <div style="margin-top:14px"><a class="btn" href="#kontakt">Jetzt buchen</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galerie">
+      <div class="container">
+        <h2>Vorher / Nachher</h2>
+        <div class="gallery">
+          <img src="/images/01.jpg" alt="Innenreinigung Polster – vorher/nachher" />
+          <img src="/images/02.jpg" alt="Lackpolitur – Glanzfinish" />
+          <img src="/images/03.jpg" alt="Felgenreinigung – Detail" />
+          <img src="/images/04.jpg" alt="Keramikversiegelung – Abperlverhalten" />
+          <img src="/images/05.jpg" alt="Cockpitpflege – seidenmatt" />
+          <img src="/images/06.jpg" alt="Schonende Handwäsche" />
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <h2>Häufige Fragen</h2>
+        <div class="faq">
+          <details>
+            <summary>Wie lange dauert eine Aufbereitung?</summary>
+            <p>Je nach Paket 1,5 bis 6 Stunden. Eine mehrstufige Politur oder Keramikversiegelung kann einen ganzen Tag beanspruchen.</p>
+          </details>
+          <details>
+            <summary>Macht ihr auch mobile Aufbereitung?</summary>
+            <p>Ja. Wenn Strom/Wasser verfügbar sind, komme ich gerne zu Ihnen. Alternativ in meiner Werkstatt in [Hamburg].</p>
+          </details>
+          <details>
+            <summary>Welche Reinigungsmittel nutzt ihr?</summary>
+            <p>Ich verwende nur hochwertige, materialschonende Reiniger. Leder, Alcantara und empfindliche Oberflächen werden entsprechend behandelt.</p>
+          </details>
+          <details>
+            <summary>Kann starker Geruch (z. B. Rauch) entfernt werden?</summary>
+            <p>Ja, mittels Tiefenreinigung und optionaler Ozonsanierung. Ich berate Sie gerne nach einer kurzen Begutachtung.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <div class="container split">
+        <div class="contact-card card">
+          <h2>Kontakt & Termin</h2>
+          <p class="muted">Antwort in der Regel innerhalb von 2 Stunden (werktags).</p>
+          <form name="kontakt" onsubmit="event.preventDefault(); alert('Danke! Ich melde mich schnellstmöglich.'); this.reset();">
+            <input type="text" name="name" placeholder="Domenik Grieser" required>
+            <input type="tel" name="phone" placeholder="+49 176 24809279 (für Rückfragen)">
+            <input type="email" name="email" placeholder="detailup@gmx.de" required>
+            <select name="paket">
+              <option value="Innen Premium">Innen Premium</option>
+              <option value="Außen Glanz">Außen Glanz</option>
+              <option value="Komplettpaket">Komplettpaket</option>
+              <option value="Individuell">Individuell</option>
+            </select>
+            <textarea name="nachricht" rows="5" placeholder="Fahrzeug (Marke/Modell), Zustand, gewünschter Termin..."></textarea>
+            <button class="btn" type="submit">Anfrage senden</button>
+            <p class="muted">Oder direkt per WhatsApp: <a href="https://wa.me/4917624809279" target="_blank" rel="noopener">+49 176 24809279</a></p>
+          </form>
+        </div>
+        <div>
+          <div class="card">
+            <h3>Standort</h3>
+            <p>Barsbüttel,22885 Hamburg</p>
+            <p class="muted">Mobilservice im Umkreis von 50 km.</p>
+            <div class="badges">
+              <span class="pill">📞 <a href="tel:+4917624809279">+49 176 24809279</a></span>
+              <span class="pill">✉️ <a href="mailto:detailup@gmx.de">detailup@gmx.de</a></span>
+              <span class="pill">📷 <a href="https://instagram.com/Detail.Up" target="_blank" rel="noopener">Instagram</a></span>
+            </div>
+          </div>
+          <div class="card" style="margin-top:10px">
+            <h3>Öffnungszeiten</h3>
+            <p>Mo–Fr: 09:00–18:00<br>Sa: 10:00–14:00<br>So/Feiertag: geschlossen</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div>© <span id="y"></span> DetailUp • Fahrzeugaufbereitung</div>
+      <div><a href="#" class="muted">Impressum</a> · <a href="#" class="muted">Datenschutz</a></div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
